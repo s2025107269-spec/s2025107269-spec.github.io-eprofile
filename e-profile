@@ -1,0 +1,215 @@
+<html>
+<head>
+    <title>E-Profile</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Montserrat&display=swap" rel="stylesheet">
+
+    <style>
+     
+        body {
+            margin: 0;
+            background-color: #f4efe9;
+            font-family: 'Montserrat', sans-serif;
+            color: #3d3a36;
+        }
+
+        nav {
+            text-align: center;
+            padding: 20px;
+            letter-spacing: 2px;
+            font-size: 14px;
+            border-bottom: 1px solid #ddd5cc;
+            position: sticky;
+            top: 0;
+            background-color: #f4efe9;
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #3d3a36;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 40px 20px;
+        }
+
+        .hero img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            margin: 10px 0;
+        }
+
+        .hero p {
+            letter-spacing: 1px;
+            color: #7a6a60;
+        }
+      
+        section {
+            padding: 60px 15%;
+            border-top: 1px solid #e2dbd3;
+        }
+
+        section:nth-child(even) {
+            background-color: #efe7df;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        h2:after {
+            content: "";
+            width: 50px;
+            height: 2px;
+            background: #8c6f5c;
+            display: block;
+            margin-top: 8px;
+        }
+
+        p {
+            line-height: 1.7;
+            max-width: 750px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: #e8e1da;
+            font-size: 14px;
+            border-top: 1px solid #ddd5cc;
+        }
+
+        footer h2 {
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">ABOUT</a>
+    <a href="#background">BACKGROUND</a>
+    <a href="#achievements">ACHIEVEMENTS</a>
+    <a href="#goals">GOALS</a>
+</nav>
+
+<div class="hero">
+    <img src="https://i.pinimg.com/736x/66/fe/5c/66fe5c8b4503c33486db70679ebe4bea.jpg" alt="Profile Picture">
+    <h1>Kimberly Irish Camacho</h1>
+  <p><center>Fidelis Senior High School | 11 STEM General - A</center></p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi! I’m a 17-year-old Grade 11 STEM student from Fidelis Senior High School, where curiosity meets creativity. As part of the STEM strand, I enjoy exploring how science and mathematics connect to real-life problems and innovative solutions. Whether it’s solving equations, conducting experiments, or learning about new technologies, I’m always eager to challenge myself and grow.
+    </p>
+</section>
+
+<section id="background">
+    <h2>Background</h2>
+
+    <p><strong>Personal Information</strong></p>
+    <ul style="list-style-type:none;">
+        <li>Full Name: Kimberly Irish M. Camacho</li>
+        <li>Birthday: January 14, 2009</li>
+        <li>Age: 17</li>
+        <li>Gender: Female</li>
+        <li>Birthplace: Marikina, Metro Manila, Philippines</li>
+        <li>Address: Brgy. San Antonio, Sto. Tomas, Batangas</li>
+    </ul>
+
+    <br>
+
+    <p><strong>Family Background</strong></p>
+    <ul style="list-style-type:none;">
+        <li>Father: Jerome R. Camacho</li>
+        <li>Mother: Maria Lannie M. Camacho</li>
+        <li>Sibling: Kenneth Ivan M. Camacho</li>
+    </ul>
+
+    <br>
+
+    <p><strong>Educational Background</strong></p>
+    <ul style="list-style-type:none;">
+        <li>Elementary: St. Thomas Academy - Avida</li>
+        <li>Junior High School: St. Thomas Academy</li>
+        <li>Senior High School: Fidelis Senior High School</li>
+    </ul>
+</section>
+
+<section id="achievements">
+    <h2>Achievements</h2>
+  <p><strong>Kindergarten</strong></p>
+            <ul>
+                <li>Achiever (S.Y. 2013 - 2014)</li>
+            </ul>
+     
+            <p><strong>Elementary</strong></p>
+            <ul>
+                <li>Achiever (S.Y. 2014 - 2015)</li>
+                <li>With Honors (S.Y. 2017 - 2018)</li>
+                <li>With Honors (S.Y. 2018 - 2019)</li>
+                <li>With Honors (S.Y. 2019 - 2020)</li>
+            </ul>
+   
+            <p><strong>Junior High School</strong></p>
+            <ul>
+              <li> Story Telling 2nd Placer (S.Y. 2021 - 2022)</li>
+              <br>
+                <li>With Honors (S.Y. 2022 - 2023)</li>
+              <li>Infographic Poster 2nd Placer (S.Y. 2022 - 2023)</li>
+              <li>Holy Rosary Month Poster Making 2nd Placer (S.Y. 2022 - 2023)</li>
+              <li>Intramurals Volleyball Champion (S.Y. 2022 - 2023)</li>
+                <br>
+                <li>With Honors (S.Y. 2023 - 2024)</li>
+                <li>Editorial Cartooning 2nd Placer (S.Y. 2023 - 2024)</li>
+                <li>Grade 9 SSG Chairperson (S.Y. 2023 - 2024)</li>
+                <li>Hataw't Indak Tomasino 2nd placer (S.Y. 2023 - 2024)</li>
+                <br>
+                <li>With Honors (S.Y. 2024 - 2025)</li>
+              <li>Best Science Investigatory Project (S.Y. 2024 - 2025)</li>
+                <li>Science Quiz Bee Third Placer (S.Y. 2024 - 2025)</li>
+                <li>Mathscore 7th Placer (S.Y. 2024 - 2025)</li>
+                <li>Most Active Club Officer (S.Y. 2024 - 2025)</li>
+            </ul>
+</section>
+</section>
+
+<section id="goals">
+    <h2>Goals</h2>
+    <p>
+        Graduating, becoming an architect, and traveling the world are meaningful life goals that reflect ambition and growth. Inspired by architects like Zaha Hadid, I aim to design structures that are both functional and visually impactful while gaining global perspective through travel.
+    </p>
+</section>
+
+<footer>
+  <center>
+    <h2>Contact Information</h2>
+    <p>Email: s2025107269@firstasia.edu.ph</p>
+    <p>© 2026 Kimberly Camacho | E-Profile</p>
+  </center>
+</footer>
+
+</body>
+</html>
